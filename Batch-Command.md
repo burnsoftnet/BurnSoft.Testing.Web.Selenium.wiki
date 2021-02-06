@@ -2,7 +2,8 @@ The Batch Command function allows you to put your commands in a list<t> and the 
 
 ### Example
 
-`List<BatchCommandList> cmd = new List<BatchCommandList>();
+`
+List<BatchCommandList> cmd = new List<BatchCommandList>();
             cmd.Add(new BatchCommandList()
             {
                 Actions = GeneralActions.MyAction.Click, UseCommand  = GeneralActions.UseCommand.WaitFound,
