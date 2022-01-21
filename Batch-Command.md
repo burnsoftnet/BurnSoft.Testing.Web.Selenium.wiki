@@ -2,6 +2,7 @@ The Batch Command function allows you to put your commands in a list<t> and the 
 
 ### Example
 
+<code>
 `string softwareMenu = "//ul[@id='jetmenu']/li[3]/a";
 
 List<BatchCommandList> cmd = new List<BatchCommandList>();`
@@ -172,3 +173,4 @@ List<BatchCommandList> cmd = new List<BatchCommandList>();`
                 TestContext.WriteLine(v.ReturnedValue);
                 testNumber++;
             }
+</code>
